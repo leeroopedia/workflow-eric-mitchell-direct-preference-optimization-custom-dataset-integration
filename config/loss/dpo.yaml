@@ -1,0 +1,13 @@
+# Direct Preference Optimization loss configuration
+# Use this after SFT validation succeeds
+name: dpo
+
+# DPO temperature: lower values mean less deviation from reference model
+beta: 0.1
+
+# Conservative DPO noise parameter (0 = standard DPO)
+# Interpreted as the fraction of preference pairs that are flipped
+label_smoothing: 0
+
+# If true, use a uniform reference model instead of the SFT checkpoint
+reference_free: false

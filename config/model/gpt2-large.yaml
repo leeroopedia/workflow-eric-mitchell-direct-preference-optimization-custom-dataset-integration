@@ -1,0 +1,9 @@
+# GPT-2 Large model configuration
+# Good for rapid validation of custom datasets before scaling up
+name_or_path: gpt2-large
+tokenizer_name_or_path: null
+archive: null
+block_name: GPT2Block
+policy_dtype: float32
+fsdp_policy_mp: null
+reference_dtype: float16

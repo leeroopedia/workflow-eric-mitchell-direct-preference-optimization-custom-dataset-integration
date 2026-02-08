@@ -1,0 +1,3 @@
+# Supervised Fine-Tuning loss configuration
+# Use this for initial validation of a new dataset
+name: sft

@@ -1,0 +1,33 @@
+# Default configuration for custom dataset integration validation.
+# Override these values via CLI or by creating experiment-specific configs.
+
+# Random seed for reproducibility
+seed: 0
+
+# Experiment name (used for output directory naming)
+exp_name: custom_dataset_validation
+
+# Dataset to use (replace with your custom dataset name)
+datasets:
+  - hh
+
+# Training configuration
+batch_size: 4
+eval_batch_size: 16
+max_length: 512
+max_prompt_length: 256
+n_epochs: 1
+n_examples: null
+n_eval_examples: 256
+
+# Model configuration
+model:
+  name_or_path: gpt2-large
+  tokenizer_name_or_path: null
+
+# Loss configuration (sft for initial validation, dpo for preference training)
+loss:
+  name: sft
+
+# Logging
+debug: true  # Set to false to enable wandb logging
